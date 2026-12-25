@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Debug Memory"
+  short_description: "Track failed hypotheses and rank the next debugging test"
+  default_prompt: "Use $ai-debug-memory to review failed fixes, compare test results and suggest the cheapest useful experiment."
